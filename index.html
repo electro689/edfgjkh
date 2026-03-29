@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ye Bihari Family Restaurant</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f8f5f0;
+    color: #222;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    position: fixed;
+    width: 100%;
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+nav h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1604908176997-125f25cc6f3d') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+}
+
+.hero-content {
+    position: relative;
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-family: 'Playfair Display', serif;
+}
+
+.hero p {
+    margin: 20px 0;
+    font-size: 1.2rem;
+}
+
+.btn {
+    padding: 12px 25px;
+    border: none;
+    margin: 10px;
+    cursor: pointer;
+    background: #d4a017;
+    color: white;
+    border-radius: 5px;
+    font-weight: 500;
+}
+
+/* TRUST */
+.trust {
+    padding: 50px;
+    text-align: center;
+}
+
+.trust h3 {
+    margin-bottom: 20px;
+}
+
+.badges {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* FEATURES */
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 20px;
+    padding: 60px;
+    text-align: center;
+}
+
+.feature {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.feature:hover {
+    transform: translateY(-5px);
+}
+
+/* TESTIMONIALS */
+.testimonials {
+    padding: 60px;
+    background: #fff;
+}
+
+.testimonials h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #f8f5f0;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.card h4 {
+    margin-top: 10px;
+}
+
+/* ABOUT */
+.about {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 60px;
+    gap: 30px;
+    align-items: center;
+}
+
+.about img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+}
+
+.about-text {
+    max-width: 500px;
+}
+
+/* CTA */
+.cta {
+    text-align: center;
+    padding: 60px;
+    background: #222;
+    color: white;
+}
+
+/* FOOTER */
+footer {
+    padding: 30px;
+    text-align: center;
+    background: #111;
+    color: #aaa;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Ye Bihari</h2>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">Reviews</a></li>
+        <li><a href="#">About</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Authentic Bihari Flavors, Cooked the Traditional Way</h1>
+        <p>Firewood cooking, bold spices, and recipes passed down through generations.</p>
+        <button class="btn">View Menu</button>
+        <button class="btn">Reserve Table</button>
+    </div>
+</section>
+
+<section class="trust">
+    <h3>Trusted by Food Lovers</h3>
+    <div class="badges">
+        <p>⭐ 4.8 Rated</p>
+        <p>Zomato Featured</p>
+        <p>Authentic Cuisine</p>
+    </div>
+</section>
+
+<section class="features">
+    <div class="feature">🔥 Firewood Cooking</div>
+    <div class="feature">🍛 Authentic Recipes</div>
+    <div class="feature">🏡 Homely Experience</div>
+    <div class="feature">🌿 Fresh Ingredients</div>
+</section>
+
+<section class="testimonials">
+    <h2>What Our Customers Say</h2>
+    <div class="cards">
+        <div class="card">
+            <p>“It’s about firewood cooking, bold spices, and recipes passed down through generations.”</p>
+            <h4>⭐ 5.0 – Bilal Sayyed</h4>
+        </div>
+        <div class="card">
+            <p>“Champaran mutton was rich, phulkas felt homemade, and litti chokha was perfect.”</p>
+            <h4>⭐ 5.0 – Ajit Anuragh</h4>
+        </div>
+        <div class="card">
+            <p>“Great taste overall, though authenticity could improve slightly.”</p>
+            <h4>⭐ 4.0 – Prashant Kadam</h4>
+        </div>
+    </div>
+</section>
+
+<section class="about">
+    <img src="https://images.unsplash.com/photo-1555992336-03a23c6eaa59" alt="">
+    <div class="about-text">
+        <h2>Our Story</h2>
+        <p>
+            Born from a passion to bring real Bihari flavors to Pune, Ye Bihari is not just a restaurant — 
+            it’s a cultural experience. Every dish reflects tradition, patience, and authenticity.
+        </p>
+    </div>
+</section>
+
+<section class="cta">
+    <h2>Taste Bihar Like Never Before</h2>
+    <button class="btn">Order Now</button>
+</section>
+
+<footer>
+    <p>© 2026 Ye Bihari Family Restaurant | Pune</p>
+</footer>
+
+</body>
+</html>
